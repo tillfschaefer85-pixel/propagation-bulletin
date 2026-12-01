@@ -15,20 +15,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-9690-radio-exterior-espa-a-n-fr": {
-      "station_id": "sw-9690-radio-exterior-espa-a-n-fr",
-      "name": "Radio Exterior Espa�a",
-      "band_class": "sw",
-      "freq_khz": 9690.0,
-      "language": "fr",
-      "distance_km": 1451.3,
-      "bearing_deg": 216.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Noblejas",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-9720-radio-romania-digital-t-fr": {
       "station_id": "sw-9720-radio-romania-digital-t-fr",
       "name": "Radio Romania DIGITAL",
@@ -40,6 +26,20 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Tiganesti",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-9690-radio-exterior-espa-a-n-fr": {
+      "station_id": "sw-9690-radio-exterior-espa-a-n-fr",
+      "name": "Radio Exterior Espa�a",
+      "band_class": "sw",
+      "freq_khz": 9690.0,
+      "language": "fr",
+      "distance_km": 1451.3,
+      "bearing_deg": 216.4,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Noblejas",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -141,6 +141,34 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-9705-radio-vaticana-site-en": {
+      "station_id": "sw-9705-radio-vaticana-site-en",
+      "name": "Radio Vaticana",
+      "band_class": "sw",
+      "freq_khz": 9705.0,
+      "language": "en",
+      "distance_km": 1080.6,
+      "bearing_deg": 154.2,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Santa Maria di Galeria",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-9705-radio-vaticana-site-fr": {
+      "station_id": "sw-9705-radio-vaticana-site-fr",
+      "name": "Radio Vaticana",
+      "band_class": "sw",
+      "freq_khz": 9705.0,
+      "language": "fr",
+      "distance_km": 1080.6,
+      "bearing_deg": 154.2,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Santa Maria di Galeria",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-7290-irrs-milano-/BUL-s-en": {
       "station_id": "sw-7290-irrs-milano-/BUL-s-en",
       "name": "IRRS Milano",
@@ -229,34 +257,6 @@
       "hints": [
         "Loop auf 105 Grad, Stoerer bei 195 oder 15 Grad ausnullbar"
       ]
-    },
-    "sw-9705-radio-vaticana-site-en": {
-      "station_id": "sw-9705-radio-vaticana-site-en",
-      "name": "Radio Vaticana",
-      "band_class": "sw",
-      "freq_khz": 9705.0,
-      "language": "en",
-      "distance_km": 1080.6,
-      "bearing_deg": 154.2,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Santa Maria di Galeria",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-9705-radio-vaticana-site-fr": {
-      "station_id": "sw-9705-radio-vaticana-site-fr",
-      "name": "Radio Vaticana",
-      "band_class": "sw",
-      "freq_khz": 9705.0,
-      "language": "fr",
-      "distance_km": 1080.6,
-      "bearing_deg": 154.2,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Santa Maria di Galeria",
-      "null_bearings_deg": null,
-      "hints": []
     },
     "sw-873-nemzetis-gi-r-di-lh-de": {
       "station_id": "sw-873-nemzetis-gi-r-di-lh-de",
@@ -408,6 +408,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-9580-radio-vaticana-site-xx": {
+      "station_id": "sw-9580-radio-vaticana-site-xx",
+      "name": "Radio Vaticana",
+      "band_class": "sw",
+      "freq_khz": 9580.0,
+      "language": null,
+      "distance_km": 1080.6,
+      "bearing_deg": 154.2,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Santa Maria di Galeria",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-7410-radio-vaticana-site-xx": {
       "station_id": "sw-7410-radio-vaticana-site-xx",
       "name": "Radio Vaticana",
@@ -441,20 +455,6 @@
       "name": "KBS World Radio",
       "band_class": "sw",
       "freq_khz": 6090.0,
-      "language": null,
-      "distance_km": 662.7,
-      "bearing_deg": 286.8,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Woofferton",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-6040-kbs-world-radio-/G-w-xx": {
-      "station_id": "sw-6040-kbs-world-radio-/G-w-xx",
-      "name": "KBS World Radio",
-      "band_class": "sw",
-      "freq_khz": 6040.0,
       "language": null,
       "distance_km": 662.7,
       "bearing_deg": 286.8,
