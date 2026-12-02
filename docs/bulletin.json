@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T22:30:59.229968+00:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:15:36.995957+00:00",
   "eibi_season": "b26",
-  "days_until_season_change": 117,
+  "days_until_season_change": 116,
   "f107_flux": 104.0,
   "entries": [
     {
@@ -351,7 +351,7 @@
       "interest_rank_score": 54.71
     },
     {
-      "station_id": "sw-9690-radio-exterior-espa-a-n-fr",
+      "station_id": "sw-9690-radio-exterior-espa-a-n-en",
       "list_kind": "main",
       "best_by_kp": [
         {
@@ -2937,121 +2937,121 @@
         {
           "kp": 0,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 1,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 2,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 3,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 4,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 5,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 6,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 7,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 8,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 9,
           "t": "18:00",
-          "score": 52.6,
+          "score": 52.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         }
       ],
@@ -3060,7 +3060,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 46.52
+      "interest_rank_score": 46.61
     },
     {
       "station_id": "sw-873-nemzetis-gi-r-di-lh-de",
@@ -3069,121 +3069,121 @@
         {
           "kp": 0,
           "t": "22:00",
-          "score": 66.9,
+          "score": 67.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 1,
           "t": "22:00",
-          "score": 66.4,
+          "score": 66.6,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.977,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 2,
           "t": "22:00",
-          "score": 66.0,
+          "score": 66.1,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.954,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 3,
           "t": "22:00",
-          "score": 65.5,
+          "score": 65.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.931,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 4,
           "t": "22:00",
-          "score": 65.1,
+          "score": 65.2,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.908,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 5,
           "t": "22:00",
-          "score": 64.7,
+          "score": 64.8,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.885,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 6,
           "t": "22:00",
-          "score": 64.2,
+          "score": 64.4,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.862,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 7,
           "t": "22:00",
-          "score": 63.8,
+          "score": 63.9,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.838,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 8,
           "t": "22:00",
-          "score": 63.3,
+          "score": 63.5,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.815,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 9,
           "t": "22:00",
-          "score": 62.9,
+          "score": 63.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.457,
             "geomagnetic": 0.792,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         }
       ],
@@ -3192,7 +3192,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 45.75
+      "interest_rank_score": 45.82
     },
     {
       "station_id": "sw-1696-cross-la-garde-radio-wx-g-fr-en",
@@ -3201,121 +3201,121 @@
         {
           "kp": 0,
           "t": "19:00",
-          "score": 67.9,
+          "score": 68.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 1,
           "t": "19:00",
-          "score": 67.7,
+          "score": 67.8,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.989,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 2,
           "t": "19:00",
-          "score": 67.5,
+          "score": 67.6,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.978,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 3,
           "t": "19:00",
-          "score": 67.3,
+          "score": 67.4,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.968,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 4,
           "t": "19:00",
-          "score": 67.1,
+          "score": 67.2,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.957,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 5,
           "t": "19:00",
-          "score": 66.9,
+          "score": 67.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.946,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 6,
           "t": "19:00",
-          "score": 66.7,
+          "score": 66.8,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
             "geomagnetic": 0.935,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         },
         {
           "kp": 7,
+          "t": "19:00",
+          "score": 66.6,
+          "gate": 1.0,
+          "components": {
+            "darkness": 1.0,
+            "field": 0.477,
+            "geomagnetic": 0.924,
+            "seasonal_noise": 0.955
+          }
+        },
+        {
+          "kp": 8,
           "t": "19:00",
           "score": 66.4,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
-            "geomagnetic": 0.924,
-            "seasonal_noise": 0.953
+            "geomagnetic": 0.913,
+            "seasonal_noise": 0.955
           }
         },
         {
-          "kp": 8,
+          "kp": 9,
           "t": "19:00",
           "score": 66.2,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.477,
-            "geomagnetic": 0.913,
-            "seasonal_noise": 0.953
-          }
-        },
-        {
-          "kp": 9,
-          "t": "19:00",
-          "score": 66.0,
-          "gate": 1.0,
-          "components": {
-            "darkness": 1.0,
-            "field": 0.477,
             "geomagnetic": 0.903,
-            "seasonal_noise": 0.953
+            "seasonal_noise": 0.955
           }
         }
       ],
@@ -3324,7 +3324,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 45.75
+      "interest_rank_score": 45.82
     },
     {
       "station_id": "sw-11640-radio-romania-int-t-xx",
