@@ -57,20 +57,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-9585-bible-voice-/BUL-s-en": {
-      "station_id": "sw-9585-bible-voice-/BUL-s-en",
-      "name": "Bible Voice",
-      "band_class": "sw",
-      "freq_khz": 9585.0,
-      "language": "en",
-      "distance_km": 1545.4,
-      "bearing_deg": 119.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Sofia-Kostinbrod",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-9620-radio-romania-int-t-en": {
       "station_id": "sw-9620-radio-romania-int-t-en",
       "name": "Radio Romania Int.",
@@ -82,6 +68,20 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Tiganesti",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-9585-bible-voice-/BUL-s-en": {
+      "station_id": "sw-9585-bible-voice-/BUL-s-en",
+      "name": "Bible Voice",
+      "band_class": "sw",
+      "freq_khz": 9585.0,
+      "language": "en",
+      "distance_km": 1545.4,
+      "bearing_deg": 119.4,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Sofia-Kostinbrod",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -113,6 +113,48 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-6195-r-northern-europe-int-/G-w-en": {
+      "station_id": "sw-6195-r-northern-europe-int-/G-w-en",
+      "name": "R.Northern Europe Int.",
+      "band_class": "sw",
+      "freq_khz": 6195.0,
+      "language": "en",
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-6040-follow-the-bible-min-/G-w-fr": {
+      "station_id": "sw-6040-follow-the-bible-min-/G-w-fr",
+      "name": "Follow the Bible Min.",
+      "band_class": "sw",
+      "freq_khz": 6040.0,
+      "language": "fr",
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-6040-ndr-gru--an-bord-/F-i-de": {
+      "station_id": "sw-6040-ndr-gru--an-bord-/F-i-de",
+      "name": "NDR Gru� an Bord",
+      "band_class": "sw",
+      "freq_khz": 6040.0,
+      "language": "de",
+      "distance_km": 565.3,
+      "bearing_deg": 219.5,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Issoudun",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-5875-mystery-for-joy-/G-w-en": {
       "station_id": "sw-5875-mystery-for-joy-/G-w-en",
       "name": "Mystery for Joy",
@@ -138,6 +180,20 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Rohrbach (Channel 292)",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-7425-bbc-w-fr": {
+      "station_id": "sw-7425-bbc-w-fr",
+      "name": "BBC",
+      "band_class": "sw",
+      "freq_khz": 7425.0,
+      "language": "fr",
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -197,62 +253,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-7310-radio-romania-int-t-en": {
-      "station_id": "sw-7310-radio-romania-int-t-en",
-      "name": "Radio Romania Int.",
-      "band_class": "sw",
-      "freq_khz": 7310.0,
-      "language": "en",
-      "distance_km": 1600.1,
-      "bearing_deg": 108.0,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7275-irrs-milano-/BUL-s-en": {
-      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
-      "name": "IRRS Milano",
-      "band_class": "sw",
-      "freq_khz": 7275.0,
-      "language": "en",
-      "distance_km": 1545.4,
-      "bearing_deg": 119.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Sofia-Kostinbrod",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7250-radio-romania-int-t-en": {
-      "station_id": "sw-7250-radio-romania-int-t-en",
-      "name": "Radio Romania Int.",
-      "band_class": "sw",
-      "freq_khz": 7250.0,
-      "language": "en",
-      "distance_km": 1600.1,
-      "bearing_deg": 108.0,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7220-radio-romania-int-t-fr": {
-      "station_id": "sw-7220-radio-romania-int-t-fr",
-      "name": "Radio Romania Int.",
-      "band_class": "sw",
-      "freq_khz": 7220.0,
-      "language": "fr",
-      "distance_km": 1600.1,
-      "bearing_deg": 108.0,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-1413-bbc-/OMA-a-en": {
       "station_id": "sw-1413-bbc-/OMA-a-en",
       "name": "BBC",
@@ -272,31 +272,12 @@
         "Loop auf 105 Grad, Stoerer bei 195 oder 15 Grad ausnullbar"
       ]
     },
-    "sw-873-nemzetis-gi-r-di-lh-de": {
-      "station_id": "sw-873-nemzetis-gi-r-di-lh-de",
-      "name": "Nemzetis�gi R�di�",
-      "band_class": "mw",
-      "freq_khz": 873.0,
-      "language": "de",
-      "distance_km": 981.8,
-      "bearing_deg": 109.2,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Lakihegy",
-      "null_bearings_deg": [
-        199.16788223406905,
-        19.167882234069054
-      ],
-      "hints": [
-        "Loop auf 109 Grad, Stoerer bei 199 oder 19 Grad ausnullbar"
-      ]
-    },
-    "sw-11640-radio-romania-int-t-xx": {
-      "station_id": "sw-11640-radio-romania-int-t-xx",
+    "sw-7310-radio-romania-int-t-en": {
+      "station_id": "sw-7310-radio-romania-int-t-en",
       "name": "Radio Romania Int.",
       "band_class": "sw",
-      "freq_khz": 11640.0,
-      "language": null,
+      "freq_khz": 7310.0,
+      "language": "en",
       "distance_km": 1600.1,
       "bearing_deg": 108.0,
       "power_kw": 100.0,
@@ -319,6 +300,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-11640-radio-romania-int-t-xx": {
+      "station_id": "sw-11640-radio-romania-int-t-xx",
+      "name": "Radio Romania Int.",
+      "band_class": "sw",
+      "freq_khz": 11640.0,
+      "language": null,
+      "distance_km": 1600.1,
+      "bearing_deg": 108.0,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Tiganesti",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-9710-radio-vaticana-site-xx": {
       "station_id": "sw-9710-radio-vaticana-site-xx",
       "name": "Radio Vaticana",
@@ -338,6 +333,20 @@
       "name": "Radio Vaticana",
       "band_class": "sw",
       "freq_khz": 9580.0,
+      "language": null,
+      "distance_km": 1080.6,
+      "bearing_deg": 154.2,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Santa Maria di Galeria",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-9585-follow-the-bible-min-/CVA-xx": {
+      "station_id": "sw-9585-follow-the-bible-min-/CVA-xx",
+      "name": "Follow the Bible Min.",
+      "band_class": "sw",
+      "freq_khz": 9585.0,
       "language": null,
       "distance_km": 1080.6,
       "bearing_deg": 154.2,
@@ -442,20 +451,6 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Sofia-Kostinbrod",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7410-radio-vaticana-site-xx": {
-      "station_id": "sw-7410-radio-vaticana-site-xx",
-      "name": "Radio Vaticana",
-      "band_class": "sw",
-      "freq_khz": 7410.0,
-      "language": null,
-      "distance_km": 1080.6,
-      "bearing_deg": 154.2,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Santa Maria di Galeria",
       "null_bearings_deg": null,
       "hints": []
     }
