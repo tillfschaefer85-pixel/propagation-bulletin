@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "stations": {
-    "sw-12030-radio-exterior-espa-a-n-fr": {
-      "station_id": "sw-12030-radio-exterior-espa-a-n-fr",
+    "sw-12030-radio-exterior-espa-a-n-en": {
+      "station_id": "sw-12030-radio-exterior-espa-a-n-en",
       "name": "Radio Exterior Espa�a",
       "band_class": "sw",
       "freq_khz": 12030.0,
-      "language": "fr",
+      "language": "en",
       "distance_km": 1451.3,
       "bearing_deg": 216.4,
       "power_kw": 100.0,
@@ -57,12 +57,12 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-9690-radio-exterior-espa-a-n-fr": {
-      "station_id": "sw-9690-radio-exterior-espa-a-n-fr",
+    "sw-9690-radio-exterior-espa-a-n-en": {
+      "station_id": "sw-9690-radio-exterior-espa-a-n-en",
       "name": "Radio Exterior Espa�a",
       "band_class": "sw",
       "freq_khz": 9690.0,
-      "language": "fr",
+      "language": "en",
       "distance_km": 1451.3,
       "bearing_deg": 216.4,
       "power_kw": 100.0,
@@ -124,20 +124,6 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Sofia-Kostinbrod",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7425-bbc-w-fr": {
-      "station_id": "sw-7425-bbc-w-fr",
-      "name": "BBC",
-      "band_class": "sw",
-      "freq_khz": 7425.0,
-      "language": "fr",
-      "distance_km": 662.7,
-      "bearing_deg": 286.8,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Woofferton",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -225,6 +211,34 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-7425-bbc-w-fr": {
+      "station_id": "sw-7425-bbc-w-fr",
+      "name": "BBC",
+      "band_class": "sw",
+      "freq_khz": 7425.0,
+      "language": "fr",
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-7220-radio-romania-int-g-en": {
+      "station_id": "sw-7220-radio-romania-int-g-en",
+      "name": "Radio Romania Int.",
+      "band_class": "sw",
+      "freq_khz": 7220.0,
+      "language": "en",
+      "distance_km": 1533.7,
+      "bearing_deg": 99.9,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Galbeni",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-1413-bbc-/OMA-a-en": {
       "station_id": "sw-1413-bbc-/OMA-a-en",
       "name": "BBC",
@@ -244,17 +258,17 @@
         "Loop auf 105 Grad, Stoerer bei 195 oder 15 Grad ausnullbar"
       ]
     },
-    "sw-7220-radio-romania-int-g-en": {
-      "station_id": "sw-7220-radio-romania-int-g-en",
-      "name": "Radio Romania Int.",
+    "sw-7290-irrs-milano-/BUL-s-en": {
+      "station_id": "sw-7290-irrs-milano-/BUL-s-en",
+      "name": "IRRS Milano",
       "band_class": "sw",
-      "freq_khz": 7220.0,
+      "freq_khz": 7290.0,
       "language": "en",
-      "distance_km": 1533.7,
-      "bearing_deg": 99.9,
+      "distance_km": 1545.4,
+      "bearing_deg": 119.4,
       "power_kw": 100.0,
       "source": "eibi",
-      "site_name": "Galbeni",
+      "site_name": "Sofia-Kostinbrod",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -269,20 +283,6 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7275-irrs-milano-/BUL-s-en": {
-      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
-      "name": "IRRS Milano",
-      "band_class": "sw",
-      "freq_khz": 7275.0,
-      "language": "en",
-      "distance_km": 1545.4,
-      "bearing_deg": 119.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Sofia-Kostinbrod",
       "null_bearings_deg": null,
       "hints": []
     },
