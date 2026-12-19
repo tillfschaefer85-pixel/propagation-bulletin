@@ -43,6 +43,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-9585-bible-voice-/BUL-s-en": {
+      "station_id": "sw-9585-bible-voice-/BUL-s-en",
+      "name": "Bible Voice",
+      "band_class": "sw",
+      "freq_khz": 9585.0,
+      "language": "en",
+      "distance_km": 1545.4,
+      "bearing_deg": 119.4,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Sofia-Kostinbrod",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-9570-radio-romania-digital-t-en": {
       "station_id": "sw-9570-radio-romania-digital-t-en",
       "name": "Radio Romania DIGITAL",
@@ -99,20 +113,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-6040-ndr-gru--an-bord-/F-i-de": {
-      "station_id": "sw-6040-ndr-gru--an-bord-/F-i-de",
-      "name": "NDR Gru� an Bord",
-      "band_class": "sw",
-      "freq_khz": 6040.0,
-      "language": "de",
-      "distance_km": 565.3,
-      "bearing_deg": 219.5,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Issoudun",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-7375-radio-romania-int-g-fr": {
       "station_id": "sw-7375-radio-romania-int-g-fr",
       "name": "Radio Romania Int.",
@@ -141,6 +141,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-6040-ndr-gru--an-bord-/F-i-de": {
+      "station_id": "sw-6040-ndr-gru--an-bord-/F-i-de",
+      "name": "NDR Gru� an Bord",
+      "band_class": "sw",
+      "freq_khz": 6040.0,
+      "language": "de",
+      "distance_km": 565.3,
+      "bearing_deg": 219.5,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Issoudun",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-7220-radio-romania-int-g-en": {
       "station_id": "sw-7220-radio-romania-int-g-en",
       "name": "Radio Romania Int.",
@@ -152,6 +166,20 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Galbeni",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-7275-irrs-milano-/BUL-s-en": {
+      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
+      "name": "IRRS Milano",
+      "band_class": "sw",
+      "freq_khz": 7275.0,
+      "language": "en",
+      "distance_km": 1545.4,
+      "bearing_deg": 119.4,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Sofia-Kostinbrod",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -180,20 +208,6 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-7275-irrs-milano-/BUL-s-en": {
-      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
-      "name": "IRRS Milano",
-      "band_class": "sw",
-      "freq_khz": 7275.0,
-      "language": "en",
-      "distance_km": 1545.4,
-      "bearing_deg": 119.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Sofia-Kostinbrod",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -280,25 +294,6 @@
       ],
       "hints": [
         "Loop auf 183 Grad, Stoerer bei 273 oder 93 Grad ausnullbar"
-      ]
-    },
-    "sw-1650-cross-corsen-radio-wx-oe-fr": {
-      "station_id": "sw-1650-cross-corsen-radio-wx-oe-fr",
-      "name": "CROSS Corsen Radio Wx",
-      "band_class": "mw",
-      "freq_khz": 1650.0,
-      "language": "fr",
-      "distance_km": 883.8,
-      "bearing_deg": 256.3,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Ouessant",
-      "null_bearings_deg": [
-        346.3031952946777,
-        166.30319529467772
-      ],
-      "hints": [
-        "Loop auf 256 Grad, Stoerer bei 346 oder 166 Grad ausnullbar"
       ]
     },
     "sw-9810-radio-romania-int-g-xx": {
@@ -399,20 +394,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-9400-bible-voice-/BUL-s-xx": {
-      "station_id": "sw-9400-bible-voice-/BUL-s-xx",
-      "name": "Bible Voice",
-      "band_class": "sw",
-      "freq_khz": 9400.0,
-      "language": null,
-      "distance_km": 1545.4,
-      "bearing_deg": 119.4,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Sofia-Kostinbrod",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-7410-radio-vaticana-site-xx": {
       "station_id": "sw-7410-radio-vaticana-site-xx",
       "name": "Radio Vaticana",
@@ -441,11 +422,11 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-6090-kbs-world-radio-/G-w-xx": {
-      "station_id": "sw-6090-kbs-world-radio-/G-w-xx",
-      "name": "KBS World Radio",
+    "sw-6145-radio-payam-/G-w-xx": {
+      "station_id": "sw-6145-radio-payam-/G-w-xx",
+      "name": "Radio Payam",
       "band_class": "sw",
-      "freq_khz": 6090.0,
+      "freq_khz": 6145.0,
       "language": null,
       "distance_km": 662.7,
       "bearing_deg": 286.8,
@@ -455,11 +436,25 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-6145-radio-payam-/G-w-xx": {
-      "station_id": "sw-6145-radio-payam-/G-w-xx",
-      "name": "Radio Payam",
+    "sw-6040-kbs-world-radio-/G-w-xx": {
+      "station_id": "sw-6040-kbs-world-radio-/G-w-xx",
+      "name": "KBS World Radio",
       "band_class": "sw",
-      "freq_khz": 6145.0,
+      "freq_khz": 6040.0,
+      "language": null,
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-6090-kbs-world-radio-/G-w-xx": {
+      "station_id": "sw-6090-kbs-world-radio-/G-w-xx",
+      "name": "KBS World Radio",
+      "band_class": "sw",
+      "freq_khz": 6090.0,
       "language": null,
       "distance_km": 662.7,
       "bearing_deg": 286.8,
