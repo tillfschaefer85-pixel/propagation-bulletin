@@ -29,20 +29,6 @@
       "null_bearings_deg": null,
       "hints": []
     },
-    "sw-9620-radio-romania-int-t-en": {
-      "station_id": "sw-9620-radio-romania-int-t-en",
-      "name": "Radio Romania Int.",
-      "band_class": "sw",
-      "freq_khz": 9620.0,
-      "language": "en",
-      "distance_km": 1600.1,
-      "bearing_deg": 108.0,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Tiganesti",
-      "null_bearings_deg": null,
-      "hints": []
-    },
     "sw-9585-bible-voice-/BUL-s-en": {
       "station_id": "sw-9585-bible-voice-/BUL-s-en",
       "name": "Bible Voice",
@@ -62,6 +48,20 @@
       "name": "Radio Romania DIGITAL",
       "band_class": "sw",
       "freq_khz": 9570.0,
+      "language": "en",
+      "distance_km": 1600.1,
+      "bearing_deg": 108.0,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Tiganesti",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-9620-radio-romania-int-t-en": {
+      "station_id": "sw-9620-radio-romania-int-t-en",
+      "name": "Radio Romania Int.",
+      "band_class": "sw",
+      "freq_khz": 9620.0,
       "language": "en",
       "distance_km": 1600.1,
       "bearing_deg": 108.0,
@@ -91,6 +91,20 @@
       "band_class": "sw",
       "freq_khz": 6195.0,
       "language": "en",
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
+    "sw-6040-follow-the-bible-min-/G-w-fr": {
+      "station_id": "sw-6040-follow-the-bible-min-/G-w-fr",
+      "name": "Follow the Bible Min.",
+      "band_class": "sw",
+      "freq_khz": 6040.0,
+      "language": "fr",
       "distance_km": 662.7,
       "bearing_deg": 286.8,
       "power_kw": 100.0,
@@ -138,20 +152,6 @@
       "power_kw": 100.0,
       "source": "eibi",
       "site_name": "Galbeni",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-6040-ndr-gru--an-bord-/F-i-de": {
-      "station_id": "sw-6040-ndr-gru--an-bord-/F-i-de",
-      "name": "NDR Gru� an Bord",
-      "band_class": "sw",
-      "freq_khz": 6040.0,
-      "language": "de",
-      "distance_km": 565.3,
-      "bearing_deg": 219.5,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Issoudun",
       "null_bearings_deg": null,
       "hints": []
     },
@@ -239,6 +239,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-6040-ndr-gru--an-bord-/F-i-de": {
+      "station_id": "sw-6040-ndr-gru--an-bord-/F-i-de",
+      "name": "NDR Gru� an Bord",
+      "band_class": "sw",
+      "freq_khz": 6040.0,
+      "language": "de",
+      "distance_km": 565.3,
+      "bearing_deg": 219.5,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Issoudun",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-1413-bbc-/OMA-a-en": {
       "station_id": "sw-1413-bbc-/OMA-a-en",
       "name": "BBC",
@@ -275,25 +289,6 @@
       ],
       "hints": [
         "Loop auf 109 Grad, Stoerer bei 199 oder 19 Grad ausnullbar"
-      ]
-    },
-    "sw-1696-cross-la-garde-radio-wx-g-fr-en": {
-      "station_id": "sw-1696-cross-la-garde-radio-wx-g-fr-en",
-      "name": "CROSS La Garde Radio Wx",
-      "band_class": "mw",
-      "freq_khz": 1696.0,
-      "language": "fr",
-      "distance_km": 874.3,
-      "bearing_deg": 183.5,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "La Garde (Toulon)",
-      "null_bearings_deg": [
-        273.4722897101715,
-        93.47228971017145
-      ],
-      "hints": [
-        "Loop auf 183 Grad, Stoerer bei 273 oder 93 Grad ausnullbar"
       ]
     },
     "sw-9810-radio-romania-int-g-xx": {
@@ -422,6 +417,20 @@
       "null_bearings_deg": null,
       "hints": []
     },
+    "sw-6090-kbs-world-radio-/G-w-xx": {
+      "station_id": "sw-6090-kbs-world-radio-/G-w-xx",
+      "name": "KBS World Radio",
+      "band_class": "sw",
+      "freq_khz": 6090.0,
+      "language": null,
+      "distance_km": 662.7,
+      "bearing_deg": 286.8,
+      "power_kw": 100.0,
+      "source": "eibi",
+      "site_name": "Woofferton",
+      "null_bearings_deg": null,
+      "hints": []
+    },
     "sw-6145-radio-payam-/G-w-xx": {
       "station_id": "sw-6145-radio-payam-/G-w-xx",
       "name": "Radio Payam",
@@ -441,20 +450,6 @@
       "name": "KBS World Radio",
       "band_class": "sw",
       "freq_khz": 6040.0,
-      "language": null,
-      "distance_km": 662.7,
-      "bearing_deg": 286.8,
-      "power_kw": 100.0,
-      "source": "eibi",
-      "site_name": "Woofferton",
-      "null_bearings_deg": null,
-      "hints": []
-    },
-    "sw-6090-kbs-world-radio-/G-w-xx": {
-      "station_id": "sw-6090-kbs-world-radio-/G-w-xx",
-      "name": "KBS World Radio",
-      "band_class": "sw",
-      "freq_khz": 6090.0,
       "language": null,
       "distance_km": 662.7,
       "bearing_deg": 286.8,
