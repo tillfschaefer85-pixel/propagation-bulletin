@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:40:46.079395+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:15:33.982767+00:00",
   "eibi_season": "b26",
-  "days_until_season_change": 86,
-  "f107_flux": 111.66666666666667,
+  "days_until_season_change": 85,
+  "f107_flux": 112.0,
   "entries": [
     {
       "station_id": "sw-9705-radio-vaticana-site-en",
@@ -16,8 +16,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.66,
-            "owf_mhz": 9.91,
+            "muf_mhz": 11.67,
+            "owf_mhz": 9.92,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -32,8 +32,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.56,
-            "owf_mhz": 9.83,
+            "muf_mhz": 11.58,
+            "owf_mhz": 9.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -48,8 +48,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.47,
-            "owf_mhz": 9.75,
+            "muf_mhz": 11.48,
+            "owf_mhz": 9.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -61,11 +61,11 @@
         {
           "kp": 3,
           "t": "21:00",
-          "score": 76.3,
-          "gate": 0.983,
+          "score": 76.7,
+          "gate": 0.988,
           "components": {
-            "muf_mhz": 11.37,
-            "owf_mhz": 9.67,
+            "muf_mhz": 11.38,
+            "owf_mhz": 9.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -77,11 +77,11 @@
         {
           "kp": 4,
           "t": "21:00",
-          "score": 73.3,
-          "gate": 0.947,
+          "score": 73.7,
+          "gate": 0.952,
           "components": {
-            "muf_mhz": 11.28,
-            "owf_mhz": 9.58,
+            "muf_mhz": 11.29,
+            "owf_mhz": 9.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -93,11 +93,11 @@
         {
           "kp": 5,
           "t": "21:00",
-          "score": 70.0,
-          "gate": 0.91,
+          "score": 70.5,
+          "gate": 0.915,
           "components": {
-            "muf_mhz": 11.18,
-            "owf_mhz": 9.5,
+            "muf_mhz": 11.19,
+            "owf_mhz": 9.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -109,11 +109,11 @@
         {
           "kp": 6,
           "t": "21:00",
-          "score": 66.5,
-          "gate": 0.872,
+          "score": 67.0,
+          "gate": 0.877,
           "components": {
-            "muf_mhz": 11.08,
-            "owf_mhz": 9.42,
+            "muf_mhz": 11.1,
+            "owf_mhz": 9.43,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -125,11 +125,11 @@
         {
           "kp": 7,
           "t": "21:00",
-          "score": 62.8,
-          "gate": 0.834,
+          "score": 63.3,
+          "gate": 0.839,
           "components": {
-            "muf_mhz": 10.99,
-            "owf_mhz": 9.34,
+            "muf_mhz": 11.0,
+            "owf_mhz": 9.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -141,11 +141,11 @@
         {
           "kp": 8,
           "t": "21:00",
-          "score": 58.9,
-          "gate": 0.796,
+          "score": 59.4,
+          "gate": 0.801,
           "components": {
-            "muf_mhz": 10.89,
-            "owf_mhz": 9.26,
+            "muf_mhz": 10.91,
+            "owf_mhz": 9.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -157,11 +157,11 @@
         {
           "kp": 9,
           "t": "21:00",
-          "score": 54.9,
-          "gate": 0.756,
+          "score": 55.4,
+          "gate": 0.761,
           "components": {
-            "muf_mhz": 10.8,
-            "owf_mhz": 9.18,
+            "muf_mhz": 10.81,
+            "owf_mhz": 9.19,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -188,8 +188,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.66,
-            "owf_mhz": 9.91,
+            "muf_mhz": 11.67,
+            "owf_mhz": 9.92,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -204,8 +204,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.56,
-            "owf_mhz": 9.83,
+            "muf_mhz": 11.58,
+            "owf_mhz": 9.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -220,8 +220,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.47,
-            "owf_mhz": 9.75,
+            "muf_mhz": 11.48,
+            "owf_mhz": 9.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -233,11 +233,11 @@
         {
           "kp": 3,
           "t": "21:30",
-          "score": 76.3,
-          "gate": 0.983,
+          "score": 76.7,
+          "gate": 0.988,
           "components": {
-            "muf_mhz": 11.37,
-            "owf_mhz": 9.67,
+            "muf_mhz": 11.38,
+            "owf_mhz": 9.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -249,11 +249,11 @@
         {
           "kp": 4,
           "t": "21:30",
-          "score": 73.3,
-          "gate": 0.947,
+          "score": 73.7,
+          "gate": 0.952,
           "components": {
-            "muf_mhz": 11.28,
-            "owf_mhz": 9.58,
+            "muf_mhz": 11.29,
+            "owf_mhz": 9.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -265,11 +265,11 @@
         {
           "kp": 5,
           "t": "21:30",
-          "score": 70.0,
-          "gate": 0.91,
+          "score": 70.5,
+          "gate": 0.915,
           "components": {
-            "muf_mhz": 11.18,
-            "owf_mhz": 9.5,
+            "muf_mhz": 11.19,
+            "owf_mhz": 9.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -281,11 +281,11 @@
         {
           "kp": 6,
           "t": "21:30",
-          "score": 66.5,
-          "gate": 0.872,
+          "score": 67.0,
+          "gate": 0.877,
           "components": {
-            "muf_mhz": 11.08,
-            "owf_mhz": 9.42,
+            "muf_mhz": 11.1,
+            "owf_mhz": 9.43,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -297,11 +297,11 @@
         {
           "kp": 7,
           "t": "21:30",
-          "score": 62.8,
-          "gate": 0.834,
+          "score": 63.3,
+          "gate": 0.839,
           "components": {
-            "muf_mhz": 10.99,
-            "owf_mhz": 9.34,
+            "muf_mhz": 11.0,
+            "owf_mhz": 9.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -313,11 +313,11 @@
         {
           "kp": 8,
           "t": "21:30",
-          "score": 58.9,
-          "gate": 0.796,
+          "score": 59.4,
+          "gate": 0.801,
           "components": {
-            "muf_mhz": 10.89,
-            "owf_mhz": 9.26,
+            "muf_mhz": 10.91,
+            "owf_mhz": 9.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -329,11 +329,11 @@
         {
           "kp": 9,
           "t": "21:30",
-          "score": 54.9,
-          "gate": 0.756,
+          "score": 55.4,
+          "gate": 0.761,
           "components": {
-            "muf_mhz": 10.8,
-            "owf_mhz": 9.18,
+            "muf_mhz": 10.81,
+            "owf_mhz": 9.19,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -360,8 +360,8 @@
           "score": 71.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -376,8 +376,8 @@
           "score": 71.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -392,8 +392,8 @@
           "score": 72.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -408,8 +408,8 @@
           "score": 72.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -421,11 +421,11 @@
         {
           "kp": 4,
           "t": "19:00",
-          "score": 72.9,
+          "score": 72.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -440,8 +440,8 @@
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -456,8 +456,8 @@
           "score": 73.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -472,8 +472,8 @@
           "score": 73.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -488,8 +488,8 @@
           "score": 74.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -501,11 +501,11 @@
         {
           "kp": 9,
           "t": "19:00",
-          "score": 74.5,
+          "score": 74.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -532,8 +532,8 @@
           "score": 71.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -548,8 +548,8 @@
           "score": 71.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -564,8 +564,8 @@
           "score": 72.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -580,8 +580,8 @@
           "score": 72.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -593,11 +593,11 @@
         {
           "kp": 4,
           "t": "18:00",
-          "score": 72.8,
+          "score": 72.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -612,8 +612,8 @@
           "score": 73.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -628,8 +628,8 @@
           "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -644,8 +644,8 @@
           "score": 73.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -660,8 +660,8 @@
           "score": 74.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -676,8 +676,8 @@
           "score": 74.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -695,6 +695,178 @@
       "interest_rank_score": 54.26
     },
     {
+      "station_id": "sw-9585-bible-voice-/BUL-s-en",
+      "list_kind": "main",
+      "best_by_kp": [
+        {
+          "kp": 0,
+          "t": "18:30",
+          "score": 71.5,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 1.0
+          }
+        },
+        {
+          "kp": 1,
+          "t": "18:30",
+          "score": 71.8,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.988
+          }
+        },
+        {
+          "kp": 2,
+          "t": "18:30",
+          "score": 72.1,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.977
+          }
+        },
+        {
+          "kp": 3,
+          "t": "18:30",
+          "score": 72.3,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.965
+          }
+        },
+        {
+          "kp": 4,
+          "t": "18:30",
+          "score": 72.6,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.953
+          }
+        },
+        {
+          "kp": 5,
+          "t": "18:30",
+          "score": 72.8,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.942
+          }
+        },
+        {
+          "kp": 6,
+          "t": "18:30",
+          "score": 73.1,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.93
+          }
+        },
+        {
+          "kp": 7,
+          "t": "18:30",
+          "score": 73.3,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.918
+          }
+        },
+        {
+          "kp": 8,
+          "t": "18:30",
+          "score": 73.6,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.907
+          }
+        },
+        {
+          "kp": 9,
+          "t": "18:30",
+          "score": 73.8,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.895
+          }
+        }
+      ],
+      "rarity": {
+        "baseline": 0.619,
+        "today": null,
+        "reason": null
+      },
+      "interest_rank_score": 54.07
+    },
+    {
       "station_id": "sw-9620-radio-romania-int-t-en",
       "list_kind": "main",
       "best_by_kp": [
@@ -704,8 +876,8 @@
           "score": 70.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -720,8 +892,8 @@
           "score": 71.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -736,8 +908,8 @@
           "score": 71.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -752,8 +924,8 @@
           "score": 72.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -768,8 +940,8 @@
           "score": 72.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -784,8 +956,8 @@
           "score": 72.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -800,8 +972,8 @@
           "score": 73.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -816,8 +988,8 @@
           "score": 73.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -829,11 +1001,11 @@
         {
           "kp": 8,
           "t": "00:00",
-          "score": 74.0,
+          "score": 73.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -845,11 +1017,11 @@
         {
           "kp": 9,
           "t": "00:00",
-          "score": 74.3,
+          "score": 74.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -876,8 +1048,8 @@
           "score": 70.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -892,8 +1064,8 @@
           "score": 71.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -908,8 +1080,8 @@
           "score": 71.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -924,8 +1096,8 @@
           "score": 72.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -940,8 +1112,8 @@
           "score": 72.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -956,8 +1128,8 @@
           "score": 72.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -972,8 +1144,8 @@
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -988,8 +1160,8 @@
           "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -1004,8 +1176,8 @@
           "score": 73.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -1020,8 +1192,8 @@
           "score": 74.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -1045,11 +1217,11 @@
         {
           "kp": 0,
           "t": "18:00",
-          "score": 71.1,
+          "score": 71.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1064,8 +1236,8 @@
           "score": 71.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1080,8 +1252,8 @@
           "score": 71.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1096,8 +1268,8 @@
           "score": 71.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1109,11 +1281,11 @@
         {
           "kp": 4,
           "t": "18:00",
-          "score": 72.2,
+          "score": 72.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1128,8 +1300,8 @@
           "score": 72.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1144,8 +1316,8 @@
           "score": 72.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1157,11 +1329,11 @@
         {
           "kp": 7,
           "t": "18:00",
-          "score": 73.0,
+          "score": 72.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1176,8 +1348,8 @@
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1189,11 +1361,11 @@
         {
           "kp": 9,
           "t": "18:00",
-          "score": 73.5,
+          "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -1220,8 +1392,8 @@
           "score": 78.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.78,
-            "owf_mhz": 7.46,
+            "muf_mhz": 8.79,
+            "owf_mhz": 7.47,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1236,7 +1408,7 @@
           "score": 79.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.47,
+            "muf_mhz": 8.48,
             "owf_mhz": 7.2,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1252,8 +1424,8 @@
           "score": 79.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.15,
-            "owf_mhz": 6.93,
+            "muf_mhz": 8.16,
+            "owf_mhz": 6.94,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1269,7 +1441,7 @@
           "gate": 1.0,
           "components": {
             "muf_mhz": 7.84,
-            "owf_mhz": 6.66,
+            "owf_mhz": 6.67,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1284,8 +1456,8 @@
           "score": 80.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.52,
-            "owf_mhz": 6.39,
+            "muf_mhz": 7.53,
+            "owf_mhz": 6.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1297,11 +1469,11 @@
         {
           "kp": 5,
           "t": "20:00",
-          "score": 76.8,
-          "gate": 0.951,
+          "score": 77.2,
+          "gate": 0.956,
           "components": {
             "muf_mhz": 7.21,
-            "owf_mhz": 6.12,
+            "owf_mhz": 6.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1313,10 +1485,10 @@
         {
           "kp": 6,
           "t": "20:00",
-          "score": 57.2,
-          "gate": 0.754,
+          "score": 57.7,
+          "gate": 0.76,
           "components": {
-            "muf_mhz": 6.89,
+            "muf_mhz": 6.9,
             "owf_mhz": 5.86,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1329,11 +1501,11 @@
         {
           "kp": 7,
           "t": "20:00",
-          "score": 34.4,
-          "gate": 0.539,
+          "score": 34.9,
+          "gate": 0.544,
           "components": {
             "muf_mhz": 6.58,
-            "owf_mhz": 5.59,
+            "owf_mhz": 5.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1345,11 +1517,11 @@
         {
           "kp": 8,
           "t": "20:00",
-          "score": 13.7,
-          "gate": 0.302,
+          "score": 14.1,
+          "gate": 0.307,
           "components": {
-            "muf_mhz": 6.26,
-            "owf_mhz": 5.32,
+            "muf_mhz": 6.27,
+            "owf_mhz": 5.33,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1361,11 +1533,11 @@
         {
           "kp": 9,
           "t": "20:00",
-          "score": 1.6,
-          "gate": 0.04,
+          "score": 1.9,
+          "gate": 0.045,
           "components": {
-            "muf_mhz": 5.94,
-            "owf_mhz": 5.05,
+            "muf_mhz": 5.95,
+            "owf_mhz": 5.06,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1389,11 +1561,11 @@
         {
           "kp": 0,
           "t": "20:00",
-          "score": 76.6,
+          "score": 76.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.78,
-            "owf_mhz": 7.46,
+            "muf_mhz": 8.79,
+            "owf_mhz": 7.47,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1405,10 +1577,10 @@
         {
           "kp": 1,
           "t": "20:00",
-          "score": 77.6,
+          "score": 77.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.47,
+            "muf_mhz": 8.48,
             "owf_mhz": 7.2,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1424,8 +1596,8 @@
           "score": 78.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.15,
-            "owf_mhz": 6.93,
+            "muf_mhz": 8.16,
+            "owf_mhz": 6.94,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1437,11 +1609,11 @@
         {
           "kp": 3,
           "t": "20:00",
-          "score": 79.5,
+          "score": 79.4,
           "gate": 1.0,
           "components": {
             "muf_mhz": 7.84,
-            "owf_mhz": 6.66,
+            "owf_mhz": 6.67,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1456,8 +1628,8 @@
           "score": 80.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.52,
-            "owf_mhz": 6.39,
+            "muf_mhz": 7.53,
+            "owf_mhz": 6.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1473,7 +1645,7 @@
           "gate": 1.0,
           "components": {
             "muf_mhz": 7.21,
-            "owf_mhz": 6.12,
+            "owf_mhz": 6.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1485,10 +1657,10 @@
         {
           "kp": 6,
           "t": "20:00",
-          "score": 79.9,
-          "gate": 0.987,
+          "score": 80.3,
+          "gate": 0.992,
           "components": {
-            "muf_mhz": 6.89,
+            "muf_mhz": 6.9,
             "owf_mhz": 5.86,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1501,11 +1673,11 @@
         {
           "kp": 7,
           "t": "20:00",
-          "score": 60.2,
-          "gate": 0.782,
+          "score": 60.7,
+          "gate": 0.787,
           "components": {
             "muf_mhz": 6.58,
-            "owf_mhz": 5.59,
+            "owf_mhz": 5.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1517,11 +1689,11 @@
         {
           "kp": 8,
           "t": "20:00",
-          "score": 36.2,
-          "gate": 0.557,
+          "score": 36.8,
+          "gate": 0.563,
           "components": {
-            "muf_mhz": 6.26,
-            "owf_mhz": 5.32,
+            "muf_mhz": 6.27,
+            "owf_mhz": 5.33,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1533,11 +1705,11 @@
         {
           "kp": 9,
           "t": "20:00",
-          "score": 14.2,
-          "gate": 0.309,
+          "score": 14.6,
+          "gate": 0.314,
           "components": {
-            "muf_mhz": 5.94,
-            "owf_mhz": 5.05,
+            "muf_mhz": 5.95,
+            "owf_mhz": 5.06,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.524,
@@ -1561,11 +1733,11 @@
         {
           "kp": 0,
           "t": "19:00",
-          "score": 80.4,
+          "score": 80.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.14,
-            "owf_mhz": 6.92,
+            "muf_mhz": 8.15,
+            "owf_mhz": 6.93,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1580,7 +1752,7 @@
           "score": 80.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.97,
+            "muf_mhz": 7.98,
             "owf_mhz": 6.78,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1596,8 +1768,8 @@
           "score": 81.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.8,
-            "owf_mhz": 6.63,
+            "muf_mhz": 7.81,
+            "owf_mhz": 6.64,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1612,8 +1784,8 @@
           "score": 81.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.63,
-            "owf_mhz": 6.48,
+            "muf_mhz": 7.64,
+            "owf_mhz": 6.49,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1628,7 +1800,7 @@
           "score": 81.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.45,
+            "muf_mhz": 7.46,
             "owf_mhz": 6.34,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1644,8 +1816,8 @@
           "score": 82.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.28,
-            "owf_mhz": 6.19,
+            "muf_mhz": 7.29,
+            "owf_mhz": 6.2,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1660,8 +1832,8 @@
           "score": 82.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.11,
-            "owf_mhz": 6.04,
+            "muf_mhz": 7.12,
+            "owf_mhz": 6.05,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1673,10 +1845,10 @@
         {
           "kp": 7,
           "t": "19:00",
-          "score": 72.8,
-          "gate": 0.897,
+          "score": 73.3,
+          "gate": 0.902,
           "components": {
-            "muf_mhz": 6.94,
+            "muf_mhz": 6.95,
             "owf_mhz": 5.9,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1689,11 +1861,11 @@
         {
           "kp": 8,
           "t": "19:00",
-          "score": 61.4,
-          "gate": 0.786,
+          "score": 62.0,
+          "gate": 0.791,
           "components": {
             "muf_mhz": 6.77,
-            "owf_mhz": 5.75,
+            "owf_mhz": 5.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1705,11 +1877,11 @@
         {
           "kp": 9,
           "t": "19:00",
-          "score": 48.8,
-          "gate": 0.669,
+          "score": 49.3,
+          "gate": 0.675,
           "components": {
-            "muf_mhz": 6.59,
-            "owf_mhz": 5.6,
+            "muf_mhz": 6.6,
+            "owf_mhz": 5.61,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1733,11 +1905,11 @@
         {
           "kp": 0,
           "t": "18:30",
-          "score": 80.2,
+          "score": 80.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 8.14,
-            "owf_mhz": 6.92,
+            "muf_mhz": 8.15,
+            "owf_mhz": 6.93,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1752,7 +1924,7 @@
           "score": 80.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.97,
+            "muf_mhz": 7.98,
             "owf_mhz": 6.78,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1768,8 +1940,8 @@
           "score": 81.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.8,
-            "owf_mhz": 6.63,
+            "muf_mhz": 7.81,
+            "owf_mhz": 6.64,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1784,8 +1956,8 @@
           "score": 81.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.63,
-            "owf_mhz": 6.48,
+            "muf_mhz": 7.64,
+            "owf_mhz": 6.49,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1800,7 +1972,7 @@
           "score": 81.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.45,
+            "muf_mhz": 7.46,
             "owf_mhz": 6.34,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1816,8 +1988,8 @@
           "score": 81.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.28,
-            "owf_mhz": 6.19,
+            "muf_mhz": 7.29,
+            "owf_mhz": 6.2,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1832,8 +2004,8 @@
           "score": 82.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 7.11,
-            "owf_mhz": 6.04,
+            "muf_mhz": 7.12,
+            "owf_mhz": 6.05,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1845,10 +2017,10 @@
         {
           "kp": 7,
           "t": "18:30",
-          "score": 76.2,
-          "gate": 0.933,
+          "score": 76.7,
+          "gate": 0.938,
           "components": {
-            "muf_mhz": 6.94,
+            "muf_mhz": 6.95,
             "owf_mhz": 5.9,
             "luf_mhz": 2.2,
             "hops": 1.0,
@@ -1861,11 +2033,11 @@
         {
           "kp": 8,
           "t": "18:30",
-          "score": 65.3,
-          "gate": 0.823,
+          "score": 65.8,
+          "gate": 0.828,
           "components": {
             "muf_mhz": 6.77,
-            "owf_mhz": 5.75,
+            "owf_mhz": 5.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1877,11 +2049,11 @@
         {
           "kp": 9,
           "t": "18:30",
-          "score": 52.9,
-          "gate": 0.707,
+          "score": 53.5,
+          "gate": 0.713,
           "components": {
-            "muf_mhz": 6.59,
-            "owf_mhz": 5.6,
+            "muf_mhz": 6.6,
+            "owf_mhz": 5.61,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.552,
@@ -1908,8 +2080,8 @@
           "score": 64.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.52,
-            "owf_mhz": 12.34,
+            "muf_mhz": 14.54,
+            "owf_mhz": 12.36,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -1921,11 +2093,11 @@
         {
           "kp": 1,
           "t": "22:00",
-          "score": 64.7,
+          "score": 64.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.19,
-            "owf_mhz": 12.06,
+            "muf_mhz": 14.21,
+            "owf_mhz": 12.08,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -1940,8 +2112,8 @@
           "score": 65.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.87,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -1956,8 +2128,8 @@
           "score": 66.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.53,
-            "owf_mhz": 11.5,
+            "muf_mhz": 13.54,
+            "owf_mhz": 11.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -1969,11 +2141,11 @@
         {
           "kp": 4,
           "t": "22:00",
-          "score": 66.7,
+          "score": 66.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.19,
-            "owf_mhz": 11.22,
+            "muf_mhz": 13.21,
+            "owf_mhz": 11.23,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -1988,8 +2160,8 @@
           "score": 67.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.86,
-            "owf_mhz": 10.93,
+            "muf_mhz": 12.88,
+            "owf_mhz": 10.95,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2004,8 +2176,8 @@
           "score": 68.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.53,
-            "owf_mhz": 10.65,
+            "muf_mhz": 12.54,
+            "owf_mhz": 10.66,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2017,11 +2189,11 @@
         {
           "kp": 7,
           "t": "22:00",
-          "score": 68.9,
+          "score": 68.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.2,
-            "owf_mhz": 10.37,
+            "muf_mhz": 12.21,
+            "owf_mhz": 10.38,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2036,8 +2208,8 @@
           "score": 69.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.87,
-            "owf_mhz": 10.09,
+            "muf_mhz": 11.88,
+            "owf_mhz": 10.1,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2049,11 +2221,11 @@
         {
           "kp": 9,
           "t": "22:00",
-          "score": 70.4,
+          "score": 70.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.53,
-            "owf_mhz": 9.8,
+            "muf_mhz": 11.55,
+            "owf_mhz": 9.81,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2080,8 +2252,8 @@
           "score": 64.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.52,
-            "owf_mhz": 12.34,
+            "muf_mhz": 14.54,
+            "owf_mhz": 12.36,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2093,11 +2265,11 @@
         {
           "kp": 1,
           "t": "22:30",
-          "score": 64.7,
+          "score": 64.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.19,
-            "owf_mhz": 12.06,
+            "muf_mhz": 14.21,
+            "owf_mhz": 12.08,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2112,8 +2284,8 @@
           "score": 65.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.87,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2128,8 +2300,8 @@
           "score": 66.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.53,
-            "owf_mhz": 11.5,
+            "muf_mhz": 13.54,
+            "owf_mhz": 11.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2141,11 +2313,11 @@
         {
           "kp": 4,
           "t": "22:30",
-          "score": 66.7,
+          "score": 66.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.19,
-            "owf_mhz": 11.22,
+            "muf_mhz": 13.21,
+            "owf_mhz": 11.23,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2160,8 +2332,8 @@
           "score": 67.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.86,
-            "owf_mhz": 10.93,
+            "muf_mhz": 12.88,
+            "owf_mhz": 10.95,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2176,8 +2348,8 @@
           "score": 68.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.53,
-            "owf_mhz": 10.65,
+            "muf_mhz": 12.54,
+            "owf_mhz": 10.66,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2189,11 +2361,11 @@
         {
           "kp": 7,
           "t": "22:30",
-          "score": 68.9,
+          "score": 68.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.2,
-            "owf_mhz": 10.37,
+            "muf_mhz": 12.21,
+            "owf_mhz": 10.38,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2208,8 +2380,8 @@
           "score": 69.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.87,
-            "owf_mhz": 10.09,
+            "muf_mhz": 11.88,
+            "owf_mhz": 10.1,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2221,11 +2393,11 @@
         {
           "kp": 9,
           "t": "22:30",
-          "score": 70.4,
+          "score": 70.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.53,
-            "owf_mhz": 9.8,
+            "muf_mhz": 11.55,
+            "owf_mhz": 9.81,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2249,121 +2421,121 @@
         {
           "kp": 0,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 1,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 2,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 3,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 4,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 5,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 6,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 7,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 8,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 9,
           "t": "18:00",
-          "score": 54.9,
+          "score": 55.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
             "field": 0.185,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         }
       ],
@@ -2372,7 +2544,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 48.56
+      "interest_rank_score": 48.65
     },
     {
       "station_id": "sw-7220-radio-romania-int-g-en",
@@ -2381,11 +2553,11 @@
         {
           "kp": 0,
           "t": "00:00",
-          "score": 63.4,
+          "score": 63.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.52,
-            "owf_mhz": 12.34,
+            "muf_mhz": 14.54,
+            "owf_mhz": 12.36,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2400,8 +2572,8 @@
           "score": 64.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.19,
-            "owf_mhz": 12.06,
+            "muf_mhz": 14.21,
+            "owf_mhz": 12.08,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2416,8 +2588,8 @@
           "score": 64.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.87,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2432,8 +2604,8 @@
           "score": 65.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.53,
-            "owf_mhz": 11.5,
+            "muf_mhz": 13.54,
+            "owf_mhz": 11.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2448,8 +2620,8 @@
           "score": 66.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.19,
-            "owf_mhz": 11.22,
+            "muf_mhz": 13.21,
+            "owf_mhz": 11.23,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2464,8 +2636,8 @@
           "score": 66.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.86,
-            "owf_mhz": 10.93,
+            "muf_mhz": 12.88,
+            "owf_mhz": 10.95,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2480,8 +2652,8 @@
           "score": 67.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.53,
-            "owf_mhz": 10.65,
+            "muf_mhz": 12.54,
+            "owf_mhz": 10.66,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2496,8 +2668,8 @@
           "score": 68.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.2,
-            "owf_mhz": 10.37,
+            "muf_mhz": 12.21,
+            "owf_mhz": 10.38,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2509,11 +2681,11 @@
         {
           "kp": 8,
           "t": "00:00",
-          "score": 69.0,
+          "score": 68.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.87,
-            "owf_mhz": 10.09,
+            "muf_mhz": 11.88,
+            "owf_mhz": 10.1,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2528,8 +2700,8 @@
           "score": 69.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.53,
-            "owf_mhz": 9.8,
+            "muf_mhz": 11.55,
+            "owf_mhz": 9.81,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -2547,178 +2719,6 @@
       "interest_rank_score": 48.35
     },
     {
-      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
-      "list_kind": "main",
-      "best_by_kp": [
-        {
-          "kp": 0,
-          "t": "20:00",
-          "score": 63.4,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 1.0
-          }
-        },
-        {
-          "kp": 1,
-          "t": "20:00",
-          "score": 63.7,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.988
-          }
-        },
-        {
-          "kp": 2,
-          "t": "20:00",
-          "score": 64.1,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.977
-          }
-        },
-        {
-          "kp": 3,
-          "t": "20:00",
-          "score": 64.4,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.965
-          }
-        },
-        {
-          "kp": 4,
-          "t": "20:00",
-          "score": 64.7,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.953
-          }
-        },
-        {
-          "kp": 5,
-          "t": "20:00",
-          "score": 65.1,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.942
-          }
-        },
-        {
-          "kp": 6,
-          "t": "20:00",
-          "score": 65.4,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.93
-          }
-        },
-        {
-          "kp": 7,
-          "t": "20:00",
-          "score": 65.8,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.918
-          }
-        },
-        {
-          "kp": 8,
-          "t": "20:00",
-          "score": 66.1,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.907
-          }
-        },
-        {
-          "kp": 9,
-          "t": "20:00",
-          "score": 66.5,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.895
-          }
-        }
-      ],
-      "rarity": {
-        "baseline": 0.619,
-        "today": null,
-        "reason": null
-      },
-      "interest_rank_score": 48.07
-    },
-    {
       "station_id": "sw-7290-irrs-milano-/BUL-s-en",
       "list_kind": "main",
       "best_by_kp": [
@@ -2728,8 +2728,8 @@
           "score": 63.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2744,8 +2744,8 @@
           "score": 63.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2760,8 +2760,8 @@
           "score": 64.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2773,11 +2773,11 @@
         {
           "kp": 3,
           "t": "20:00",
-          "score": 64.5,
+          "score": 64.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2792,8 +2792,8 @@
           "score": 64.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2808,8 +2808,8 @@
           "score": 65.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2821,11 +2821,11 @@
         {
           "kp": 6,
           "t": "20:00",
-          "score": 65.5,
+          "score": 65.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2840,8 +2840,8 @@
           "score": 65.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2853,11 +2853,11 @@
         {
           "kp": 8,
           "t": "20:00",
-          "score": 66.2,
+          "score": 66.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2872,8 +2872,8 @@
           "score": 66.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -2900,8 +2900,8 @@
           "score": 62.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2913,11 +2913,11 @@
         {
           "kp": 1,
           "t": "22:30",
-          "score": 63.3,
+          "score": 63.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2932,8 +2932,8 @@
           "score": 63.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2948,8 +2948,8 @@
           "score": 64.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2964,8 +2964,8 @@
           "score": 64.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2977,11 +2977,11 @@
         {
           "kp": 5,
           "t": "22:30",
-          "score": 65.3,
+          "score": 65.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -2996,8 +2996,8 @@
           "score": 65.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3009,11 +3009,11 @@
         {
           "kp": 7,
           "t": "22:30",
-          "score": 66.4,
+          "score": 66.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3028,8 +3028,8 @@
           "score": 66.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3041,11 +3041,11 @@
         {
           "kp": 9,
           "t": "22:30",
-          "score": 67.5,
+          "score": 67.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3063,20 +3063,20 @@
       "interest_rank_score": 48.0
     },
     {
-      "station_id": "sw-7250-radio-romania-int-t-en",
+      "station_id": "sw-7275-irrs-milano-/BUL-s-en",
       "list_kind": "main",
       "best_by_kp": [
         {
           "kp": 0,
-          "t": "22:30",
-          "score": 62.5,
+          "t": "20:00",
+          "score": 63.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
             "geomagnetic": 1.0
@@ -3084,287 +3084,287 @@
         },
         {
           "kp": 1,
-          "t": "22:30",
-          "score": 63.0,
+          "t": "20:00",
+          "score": 63.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.983
+            "geomagnetic": 0.988
           }
         },
         {
           "kp": 2,
-          "t": "22:30",
-          "score": 63.5,
+          "t": "20:00",
+          "score": 64.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.977
+          }
+        },
+        {
+          "kp": 3,
+          "t": "20:00",
+          "score": 64.4,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
             "geomagnetic": 0.965
           }
         },
         {
-          "kp": 3,
-          "t": "22:30",
-          "score": 64.0,
+          "kp": 4,
+          "t": "20:00",
+          "score": 64.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.948
+            "geomagnetic": 0.953
           }
         },
         {
-          "kp": 4,
-          "t": "22:30",
-          "score": 64.5,
+          "kp": 5,
+          "t": "20:00",
+          "score": 65.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
+            "aiming": 1.0,
+            "darkness": 1.0,
+            "geomagnetic": 0.942
+          }
+        },
+        {
+          "kp": 6,
+          "t": "20:00",
+          "score": 65.4,
+          "gate": 1.0,
+          "components": {
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
+            "luf_mhz": 2.2,
+            "hops": 1.0,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
             "geomagnetic": 0.93
           }
         },
         {
-          "kp": 5,
-          "t": "22:30",
-          "score": 65.0,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.376,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.913
-          }
-        },
-        {
-          "kp": 6,
-          "t": "22:30",
-          "score": 65.5,
-          "gate": 1.0,
-          "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.376,
-            "aiming": 1.0,
-            "darkness": 1.0,
-            "geomagnetic": 0.896
-          }
-        },
-        {
           "kp": 7,
-          "t": "22:30",
-          "score": 66.1,
+          "t": "20:00",
+          "score": 65.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.878
+            "geomagnetic": 0.918
           }
         },
         {
           "kp": 8,
-          "t": "22:30",
-          "score": 66.6,
+          "t": "20:00",
+          "score": 66.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.861
+            "geomagnetic": 0.907
           }
         },
         {
           "kp": 9,
-          "t": "22:30",
-          "score": 67.2,
+          "t": "20:00",
+          "score": 66.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
-            "field": 0.376,
+            "field": 0.381,
             "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.843
+            "geomagnetic": 0.895
           }
         }
       ],
       "rarity": {
-        "baseline": 0.624,
+        "baseline": 0.619,
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 47.85
+      "interest_rank_score": 47.99
     },
     {
-      "station_id": "sw-873-nemzetis-gi-r-di-lh-de",
+      "station_id": "sw-1696-cross-la-garde-radio-wx-g-fr-en",
       "list_kind": "main",
       "best_by_kp": [
         {
           "kp": 0,
-          "t": "22:00",
-          "score": 69.9,
+          "t": "19:00",
+          "score": 71.0,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
+            "field": 0.477,
             "geomagnetic": 1.0,
-            "seasonal_noise": 0.996
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 1,
-          "t": "22:00",
-          "score": 69.4,
+          "t": "19:00",
+          "score": 70.8,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.977,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.989,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 2,
-          "t": "22:00",
-          "score": 69.0,
+          "t": "19:00",
+          "score": 70.6,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.954,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.978,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 3,
-          "t": "22:00",
-          "score": 68.5,
+          "t": "19:00",
+          "score": 70.4,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.931,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.968,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 4,
-          "t": "22:00",
-          "score": 68.0,
+          "t": "19:00",
+          "score": 70.1,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.908,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.957,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 5,
-          "t": "22:00",
-          "score": 67.6,
+          "t": "19:00",
+          "score": 69.9,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.885,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.946,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 6,
-          "t": "22:00",
-          "score": 67.1,
+          "t": "19:00",
+          "score": 69.7,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.862,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.935,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 7,
-          "t": "22:00",
-          "score": 66.7,
+          "t": "19:00",
+          "score": 69.5,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.838,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.924,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 8,
-          "t": "22:00",
-          "score": 66.2,
+          "t": "19:00",
+          "score": 69.3,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.815,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.913,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 9,
-          "t": "22:00",
-          "score": 65.7,
+          "t": "19:00",
+          "score": 69.1,
           "gate": 1.0,
           "components": {
             "darkness": 1.0,
-            "field": 0.457,
-            "geomagnetic": 0.792,
-            "seasonal_noise": 0.996
+            "field": 0.477,
+            "geomagnetic": 0.903,
+            "seasonal_noise": 0.997
           }
         }
       ],
       "rarity": {
-        "baseline": 0.543,
+        "baseline": 0.523,
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 47.83
+      "interest_rank_score": 47.85
     },
     {
       "station_id": "sw-11640-radio-romania-int-t-xx",
@@ -3373,11 +3373,11 @@
         {
           "kp": 0,
           "t": "23:00",
-          "score": 74.6,
+          "score": 74.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3392,8 +3392,8 @@
           "score": 74.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3405,11 +3405,11 @@
         {
           "kp": 2,
           "t": "23:00",
-          "score": 74.9,
+          "score": 74.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3421,11 +3421,11 @@
         {
           "kp": 3,
           "t": "23:00",
-          "score": 75.0,
+          "score": 74.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3440,8 +3440,8 @@
           "score": 75.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3453,11 +3453,11 @@
         {
           "kp": 5,
           "t": "23:00",
-          "score": 72.8,
-          "gate": 0.971,
+          "score": 73.1,
+          "gate": 0.976,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3469,11 +3469,11 @@
         {
           "kp": 6,
           "t": "23:00",
-          "score": 65.6,
-          "gate": 0.888,
+          "score": 66.1,
+          "gate": 0.893,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3485,11 +3485,11 @@
         {
           "kp": 7,
           "t": "23:00",
-          "score": 57.4,
-          "gate": 0.801,
+          "score": 57.9,
+          "gate": 0.806,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3501,11 +3501,11 @@
         {
           "kp": 8,
           "t": "23:00",
-          "score": 48.3,
-          "gate": 0.711,
+          "score": 48.8,
+          "gate": 0.716,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3517,11 +3517,11 @@
         {
           "kp": 9,
           "t": "23:00",
-          "score": 38.8,
-          "gate": 0.617,
+          "score": 39.3,
+          "gate": 0.623,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -3536,7 +3536,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 56.44
+      "interest_rank_score": 56.37
     },
     {
       "station_id": "sw-12030-radio-exterior-espa-a-n-xx",
@@ -3548,13 +3548,13 @@
           "score": 75.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.25,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.45,
+            "owf_mhz": 12.28,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 1.0
           }
         },
@@ -3564,29 +3564,29 @@
           "score": 75.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.37,
-            "owf_mhz": 12.22,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.4,
+            "owf_mhz": 12.24,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.997
           }
         },
         {
           "kp": 2,
           "t": "18:00",
-          "score": 75.7,
+          "score": 75.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.33,
-            "owf_mhz": 12.18,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.36,
+            "owf_mhz": 12.21,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.994
           }
         },
@@ -3596,13 +3596,13 @@
           "score": 75.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.29,
-            "owf_mhz": 12.14,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.32,
+            "owf_mhz": 12.17,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.991
           }
         },
@@ -3612,13 +3612,13 @@
           "score": 75.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.24,
-            "owf_mhz": 12.11,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.988
           }
         },
@@ -3628,13 +3628,13 @@
           "score": 75.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.2,
-            "owf_mhz": 12.07,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.23,
+            "owf_mhz": 12.1,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.985
           }
         },
@@ -3644,61 +3644,61 @@
           "score": 75.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.16,
-            "owf_mhz": 12.03,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.19,
+            "owf_mhz": 12.06,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.982
           }
         },
         {
           "kp": 7,
           "t": "18:00",
-          "score": 74.8,
-          "gate": 0.988,
+          "score": 75.5,
+          "gate": 0.998,
           "components": {
-            "muf_mhz": 14.11,
-            "owf_mhz": 12.0,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.02,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.979
           }
         },
         {
           "kp": 8,
           "t": "18:00",
-          "score": 73.7,
-          "gate": 0.975,
+          "score": 74.5,
+          "gate": 0.984,
           "components": {
-            "muf_mhz": 14.07,
-            "owf_mhz": 11.96,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.99,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.976
           }
         },
         {
           "kp": 9,
           "t": "18:00",
-          "score": 72.7,
-          "gate": 0.962,
+          "score": 73.4,
+          "gate": 0.971,
           "components": {
-            "muf_mhz": 14.03,
-            "owf_mhz": 11.92,
-            "luf_mhz": 4.26,
+            "muf_mhz": 14.06,
+            "owf_mhz": 11.95,
+            "luf_mhz": 4.49,
             "hops": 1.0,
             "field": 0.392,
             "aiming": 1.0,
-            "darkness": 0.571,
+            "darkness": 0.524,
             "geomagnetic": 0.973
           }
         }
@@ -3708,7 +3708,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 56.16
+      "interest_rank_score": 56.09
     },
     {
       "station_id": "sw-9810-radio-romania-int-g-xx",
@@ -3717,11 +3717,11 @@
         {
           "kp": 0,
           "t": "18:00",
-          "score": 72.3,
+          "score": 72.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.52,
-            "owf_mhz": 12.34,
+            "muf_mhz": 14.54,
+            "owf_mhz": 12.36,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3733,11 +3733,11 @@
         {
           "kp": 1,
           "t": "18:00",
-          "score": 72.8,
+          "score": 72.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.19,
-            "owf_mhz": 12.06,
+            "muf_mhz": 14.21,
+            "owf_mhz": 12.08,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3752,8 +3752,8 @@
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.87,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3768,8 +3768,8 @@
           "score": 73.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.53,
-            "owf_mhz": 11.5,
+            "muf_mhz": 13.54,
+            "owf_mhz": 11.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3784,8 +3784,8 @@
           "score": 74.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.19,
-            "owf_mhz": 11.22,
+            "muf_mhz": 13.21,
+            "owf_mhz": 11.23,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3800,8 +3800,8 @@
           "score": 74.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.86,
-            "owf_mhz": 10.93,
+            "muf_mhz": 12.88,
+            "owf_mhz": 10.95,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3816,8 +3816,8 @@
           "score": 74.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.53,
-            "owf_mhz": 10.65,
+            "muf_mhz": 12.54,
+            "owf_mhz": 10.66,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3832,8 +3832,8 @@
           "score": 75.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.2,
-            "owf_mhz": 10.37,
+            "muf_mhz": 12.21,
+            "owf_mhz": 10.38,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3848,8 +3848,8 @@
           "score": 75.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.87,
-            "owf_mhz": 10.09,
+            "muf_mhz": 11.88,
+            "owf_mhz": 10.1,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3861,11 +3861,11 @@
         {
           "kp": 9,
           "t": "18:00",
-          "score": 75.1,
-          "gate": 0.997,
+          "score": 75.3,
+          "gate": 1.0,
           "components": {
-            "muf_mhz": 11.53,
-            "owf_mhz": 9.8,
+            "muf_mhz": 11.55,
+            "owf_mhz": 9.81,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.383,
@@ -3889,11 +3889,11 @@
         {
           "kp": 0,
           "t": "23:00",
-          "score": 77.6,
+          "score": 77.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.66,
-            "owf_mhz": 9.91,
+            "muf_mhz": 11.67,
+            "owf_mhz": 9.92,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3908,8 +3908,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.56,
-            "owf_mhz": 9.83,
+            "muf_mhz": 11.58,
+            "owf_mhz": 9.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3924,8 +3924,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.47,
-            "owf_mhz": 9.75,
+            "muf_mhz": 11.48,
+            "owf_mhz": 9.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3940,8 +3940,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.37,
-            "owf_mhz": 9.67,
+            "muf_mhz": 11.38,
+            "owf_mhz": 9.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3956,8 +3956,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.28,
-            "owf_mhz": 9.58,
+            "muf_mhz": 11.29,
+            "owf_mhz": 9.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3969,11 +3969,11 @@
         {
           "kp": 5,
           "t": "23:00",
-          "score": 74.9,
-          "gate": 0.966,
+          "score": 75.3,
+          "gate": 0.971,
           "components": {
-            "muf_mhz": 11.18,
-            "owf_mhz": 9.5,
+            "muf_mhz": 11.19,
+            "owf_mhz": 9.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -3985,11 +3985,11 @@
         {
           "kp": 6,
           "t": "23:00",
-          "score": 71.7,
-          "gate": 0.929,
+          "score": 72.1,
+          "gate": 0.934,
           "components": {
-            "muf_mhz": 11.08,
-            "owf_mhz": 9.42,
+            "muf_mhz": 11.1,
+            "owf_mhz": 9.43,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4001,11 +4001,11 @@
         {
           "kp": 7,
           "t": "23:00",
-          "score": 68.3,
-          "gate": 0.891,
+          "score": 68.7,
+          "gate": 0.896,
           "components": {
-            "muf_mhz": 10.99,
-            "owf_mhz": 9.34,
+            "muf_mhz": 11.0,
+            "owf_mhz": 9.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4017,11 +4017,11 @@
         {
           "kp": 8,
           "t": "23:00",
-          "score": 64.6,
-          "gate": 0.853,
+          "score": 65.1,
+          "gate": 0.858,
           "components": {
-            "muf_mhz": 10.89,
-            "owf_mhz": 9.26,
+            "muf_mhz": 10.91,
+            "owf_mhz": 9.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4033,11 +4033,11 @@
         {
           "kp": 9,
           "t": "23:00",
-          "score": 60.8,
-          "gate": 0.814,
+          "score": 61.3,
+          "gate": 0.819,
           "components": {
-            "muf_mhz": 10.8,
-            "owf_mhz": 9.18,
+            "muf_mhz": 10.81,
+            "owf_mhz": 9.19,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4064,8 +4064,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.66,
-            "owf_mhz": 9.91,
+            "muf_mhz": 11.67,
+            "owf_mhz": 9.92,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4080,8 +4080,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.56,
-            "owf_mhz": 9.83,
+            "muf_mhz": 11.58,
+            "owf_mhz": 9.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4096,8 +4096,8 @@
           "score": 77.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 11.47,
-            "owf_mhz": 9.75,
+            "muf_mhz": 11.48,
+            "owf_mhz": 9.76,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4109,11 +4109,11 @@
         {
           "kp": 3,
           "t": "18:00",
-          "score": 76.1,
-          "gate": 0.981,
+          "score": 76.5,
+          "gate": 0.986,
           "components": {
-            "muf_mhz": 11.37,
-            "owf_mhz": 9.67,
+            "muf_mhz": 11.38,
+            "owf_mhz": 9.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4125,11 +4125,11 @@
         {
           "kp": 4,
           "t": "18:00",
-          "score": 73.1,
-          "gate": 0.944,
+          "score": 73.5,
+          "gate": 0.949,
           "components": {
-            "muf_mhz": 11.28,
-            "owf_mhz": 9.58,
+            "muf_mhz": 11.29,
+            "owf_mhz": 9.6,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4141,11 +4141,11 @@
         {
           "kp": 5,
           "t": "18:00",
-          "score": 69.8,
-          "gate": 0.908,
+          "score": 70.2,
+          "gate": 0.913,
           "components": {
-            "muf_mhz": 11.18,
-            "owf_mhz": 9.5,
+            "muf_mhz": 11.19,
+            "owf_mhz": 9.51,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4157,11 +4157,11 @@
         {
           "kp": 6,
           "t": "18:00",
-          "score": 66.3,
-          "gate": 0.87,
+          "score": 66.8,
+          "gate": 0.875,
           "components": {
-            "muf_mhz": 11.08,
-            "owf_mhz": 9.42,
+            "muf_mhz": 11.1,
+            "owf_mhz": 9.43,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4173,11 +4173,11 @@
         {
           "kp": 7,
           "t": "18:00",
-          "score": 62.6,
-          "gate": 0.832,
+          "score": 63.1,
+          "gate": 0.837,
           "components": {
-            "muf_mhz": 10.99,
-            "owf_mhz": 9.34,
+            "muf_mhz": 11.0,
+            "owf_mhz": 9.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4189,11 +4189,11 @@
         {
           "kp": 8,
           "t": "18:00",
-          "score": 58.7,
-          "gate": 0.793,
+          "score": 59.2,
+          "gate": 0.798,
           "components": {
-            "muf_mhz": 10.89,
-            "owf_mhz": 9.26,
+            "muf_mhz": 10.91,
+            "owf_mhz": 9.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4205,11 +4205,11 @@
         {
           "kp": 9,
           "t": "18:00",
-          "score": 54.6,
-          "gate": 0.754,
+          "score": 55.1,
+          "gate": 0.759,
           "components": {
-            "muf_mhz": 10.8,
-            "owf_mhz": 9.18,
+            "muf_mhz": 10.81,
+            "owf_mhz": 9.19,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.441,
@@ -4233,11 +4233,11 @@
         {
           "kp": 0,
           "t": "18:00",
-          "score": 72.1,
+          "score": 72.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4252,8 +4252,8 @@
           "score": 72.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4265,11 +4265,11 @@
         {
           "kp": 2,
           "t": "18:00",
-          "score": 72.6,
+          "score": 72.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4284,8 +4284,8 @@
           "score": 72.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4297,11 +4297,11 @@
         {
           "kp": 4,
           "t": "18:00",
-          "score": 73.1,
+          "score": 73.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4316,8 +4316,8 @@
           "score": 73.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4332,8 +4332,8 @@
           "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4345,11 +4345,11 @@
         {
           "kp": 7,
           "t": "18:00",
-          "score": 73.8,
+          "score": 73.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4364,8 +4364,8 @@
           "score": 74.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4380,8 +4380,8 @@
           "score": 74.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4396,7 +4396,7 @@
         "today": null,
         "reason": null
       },
-      "interest_rank_score": 54.44
+      "interest_rank_score": 54.37
     },
     {
       "station_id": "sw-9690-radio-exterior-espa-a-n-xx",
@@ -4404,12 +4404,12 @@
       "best_by_kp": [
         {
           "kp": 0,
-          "t": "20:00",
-          "score": 73.1,
+          "t": "19:00",
+          "score": 73.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.04,
-            "owf_mhz": 11.93,
+            "muf_mhz": 14.06,
+            "owf_mhz": 11.95,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4420,12 +4420,12 @@
         },
         {
           "kp": 1,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.0,
-            "owf_mhz": 11.9,
+            "muf_mhz": 14.01,
+            "owf_mhz": 11.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4436,12 +4436,12 @@
         },
         {
           "kp": 2,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.96,
-            "owf_mhz": 11.86,
+            "muf_mhz": 13.97,
+            "owf_mhz": 11.88,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4452,12 +4452,12 @@
         },
         {
           "kp": 3,
-          "t": "20:00",
-          "score": 73.3,
+          "t": "19:00",
+          "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.83,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4468,12 +4468,12 @@
         },
         {
           "kp": 4,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.87,
-            "owf_mhz": 11.79,
+            "muf_mhz": 13.89,
+            "owf_mhz": 11.8,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4484,12 +4484,12 @@
         },
         {
           "kp": 5,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.83,
-            "owf_mhz": 11.76,
+            "muf_mhz": 13.85,
+            "owf_mhz": 11.77,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4500,12 +4500,12 @@
         },
         {
           "kp": 6,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.79,
-            "owf_mhz": 11.72,
+            "muf_mhz": 13.8,
+            "owf_mhz": 11.73,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4516,12 +4516,12 @@
         },
         {
           "kp": 7,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.75,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.7,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4532,12 +4532,12 @@
         },
         {
           "kp": 8,
-          "t": "20:00",
-          "score": 73.6,
+          "t": "19:00",
+          "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.7,
-            "owf_mhz": 11.65,
+            "muf_mhz": 13.72,
+            "owf_mhz": 11.66,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4548,12 +4548,12 @@
         },
         {
           "kp": 9,
-          "t": "20:00",
+          "t": "19:00",
           "score": 73.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.66,
-            "owf_mhz": 11.61,
+            "muf_mhz": 13.68,
+            "owf_mhz": 11.63,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.392,
@@ -4580,8 +4580,8 @@
           "score": 71.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4593,11 +4593,11 @@
         {
           "kp": 1,
           "t": "21:00",
-          "score": 71.7,
+          "score": 71.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4612,8 +4612,8 @@
           "score": 71.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4628,8 +4628,8 @@
           "score": 72.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4641,11 +4641,11 @@
         {
           "kp": 4,
           "t": "21:00",
-          "score": 72.5,
+          "score": 72.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4660,8 +4660,8 @@
           "score": 72.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4676,8 +4676,8 @@
           "score": 73.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4692,8 +4692,8 @@
           "score": 73.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4708,8 +4708,8 @@
           "score": 73.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4724,8 +4724,8 @@
           "score": 73.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4752,8 +4752,8 @@
           "score": 71.3,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
+            "muf_mhz": 14.61,
+            "owf_mhz": 12.42,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4765,11 +4765,11 @@
         {
           "kp": 1,
           "t": "18:30",
-          "score": 71.6,
+          "score": 71.5,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
+            "muf_mhz": 14.44,
+            "owf_mhz": 12.27,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4784,8 +4784,8 @@
           "score": 71.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
+            "muf_mhz": 14.27,
+            "owf_mhz": 12.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4800,8 +4800,8 @@
           "score": 72.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
+            "muf_mhz": 14.1,
+            "owf_mhz": 11.98,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4816,8 +4816,8 @@
           "score": 72.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
+            "muf_mhz": 13.93,
+            "owf_mhz": 11.84,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4832,8 +4832,8 @@
           "score": 72.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
+            "muf_mhz": 13.76,
+            "owf_mhz": 11.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4848,8 +4848,8 @@
           "score": 72.9,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
+            "muf_mhz": 13.59,
+            "owf_mhz": 11.55,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4861,11 +4861,11 @@
         {
           "kp": 7,
           "t": "18:30",
-          "score": 73.2,
+          "score": 73.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
+            "muf_mhz": 13.42,
+            "owf_mhz": 11.4,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4880,8 +4880,8 @@
           "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
+            "muf_mhz": 13.25,
+            "owf_mhz": 11.26,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4896,8 +4896,8 @@
           "score": 73.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
+            "muf_mhz": 13.08,
+            "owf_mhz": 11.11,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.381,
@@ -4924,8 +4924,8 @@
           "score": 70.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -4940,8 +4940,8 @@
           "score": 71.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -4956,8 +4956,8 @@
           "score": 71.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -4969,11 +4969,11 @@
         {
           "kp": 3,
           "t": "21:00",
-          "score": 71.9,
+          "score": 71.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -4985,11 +4985,11 @@
         {
           "kp": 4,
           "t": "21:00",
-          "score": 72.3,
+          "score": 72.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5001,11 +5001,11 @@
         {
           "kp": 5,
           "t": "21:00",
-          "score": 72.7,
+          "score": 72.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5020,8 +5020,8 @@
           "score": 73.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5036,8 +5036,8 @@
           "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5049,11 +5049,11 @@
         {
           "kp": 8,
           "t": "21:00",
-          "score": 73.8,
+          "score": 73.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5068,8 +5068,8 @@
           "score": 74.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5096,8 +5096,8 @@
           "score": 70.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.9,
-            "owf_mhz": 12.66,
+            "muf_mhz": 14.91,
+            "owf_mhz": 12.68,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5112,8 +5112,8 @@
           "score": 71.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.64,
-            "owf_mhz": 12.44,
+            "muf_mhz": 14.65,
+            "owf_mhz": 12.46,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5128,8 +5128,8 @@
           "score": 71.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.38,
-            "owf_mhz": 12.22,
+            "muf_mhz": 14.39,
+            "owf_mhz": 12.24,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5141,11 +5141,11 @@
         {
           "kp": 3,
           "t": "23:00",
-          "score": 71.9,
+          "score": 71.8,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.12,
-            "owf_mhz": 12.0,
+            "muf_mhz": 14.14,
+            "owf_mhz": 12.01,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5157,11 +5157,11 @@
         {
           "kp": 4,
           "t": "23:00",
-          "score": 72.3,
+          "score": 72.2,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.86,
-            "owf_mhz": 11.78,
+            "muf_mhz": 13.88,
+            "owf_mhz": 11.79,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5173,11 +5173,11 @@
         {
           "kp": 5,
           "t": "23:00",
-          "score": 72.7,
+          "score": 72.6,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.6,
-            "owf_mhz": 11.56,
+            "muf_mhz": 13.62,
+            "owf_mhz": 11.57,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5192,8 +5192,8 @@
           "score": 73.0,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.34,
-            "owf_mhz": 11.34,
+            "muf_mhz": 13.36,
+            "owf_mhz": 11.35,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5208,8 +5208,8 @@
           "score": 73.4,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.08,
-            "owf_mhz": 11.12,
+            "muf_mhz": 13.1,
+            "owf_mhz": 11.13,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5221,11 +5221,11 @@
         {
           "kp": 8,
           "t": "23:00",
-          "score": 73.8,
+          "score": 73.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.82,
-            "owf_mhz": 10.9,
+            "muf_mhz": 12.84,
+            "owf_mhz": 10.91,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5240,8 +5240,8 @@
           "score": 74.1,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 12.56,
-            "owf_mhz": 10.68,
+            "muf_mhz": 12.58,
+            "owf_mhz": 10.69,
             "luf_mhz": 2.2,
             "hops": 1.0,
             "field": 0.376,
@@ -5259,176 +5259,136 @@
       "interest_rank_score": 53.8
     },
     {
-      "station_id": "sw-9400-bible-voice-/BUL-s-xx",
+      "station_id": "sw-980-r-dio-nacional-amaz-nia-b-xx",
       "list_kind": "dx",
       "best_by_kp": [
         {
           "kp": 0,
-          "t": "19:00",
-          "score": 71.1,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.59,
-            "owf_mhz": 12.4,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 1.0
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 1,
-          "t": "19:00",
-          "score": 71.3,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.42,
-            "owf_mhz": 12.26,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.988
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 2,
-          "t": "19:00",
-          "score": 71.6,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.25,
-            "owf_mhz": 12.11,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.977
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 3,
-          "t": "19:00",
-          "score": 71.9,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 14.08,
-            "owf_mhz": 11.97,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.965
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 4,
-          "t": "19:00",
-          "score": 72.2,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.91,
-            "owf_mhz": 11.82,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.953
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 5,
-          "t": "19:00",
-          "score": 72.4,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.74,
-            "owf_mhz": 11.68,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.942
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 6,
-          "t": "19:00",
-          "score": 72.7,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.57,
-            "owf_mhz": 11.53,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.93
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 7,
-          "t": "19:00",
-          "score": 73.0,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.4,
-            "owf_mhz": 11.39,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.918
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 8,
-          "t": "19:00",
-          "score": 73.2,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.23,
-            "owf_mhz": 11.25,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.907
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         },
         {
           "kp": 9,
-          "t": "19:00",
-          "score": 73.5,
+          "t": "23:30",
+          "score": 51.7,
           "gate": 1.0,
           "components": {
-            "muf_mhz": 13.06,
-            "owf_mhz": 11.1,
-            "luf_mhz": 2.2,
-            "hops": 1.0,
-            "field": 0.381,
-            "aiming": 1.0,
             "darkness": 1.0,
-            "geomagnetic": 0.895
+            "field": 0.124,
+            "geomagnetic": 1.0,
+            "seasonal_noise": 0.997
           }
         }
       ],
       "rarity": {
-        "baseline": 0.619,
-        "today": null,
-        "reason": null
+        "baseline": 0.876,
+        "today": 1.0,
+        "reason": "Grauzone am Sender gegen 22:30"
       },
-      "interest_rank_score": 53.69
+      "interest_rank_score": 51.7
     }
   ]
 }
